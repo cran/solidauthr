@@ -1,0 +1,14 @@
+32df7e6a7f390a5b78b2c2ec73d44ac6 *DESCRIPTION
+dc60fc26c9c24ffcbaa2ae108a2fba15 *LICENSE
+5a14b2e0d6c84b2488c95d577a39edd7 *NAMESPACE
+8e6d454c4b76aabee17c48a5c7f2e778 *NEWS.md
+5b686168d89d6bf2b045b73c8bf74737 *R/dpop.R
+87ecde0718d76cc4de75a7c1a900b150 *R/http.R
+7617fe2e6be0af06988c127bf4e0ab46 *R/session.R
+187d909d74d29515bd9a343a3c51bfdd *R/utils.R
+d57f037406f2e3af75bd31ad9410efd1 *README.md
+d8a1e535947d4e01b100be60200c851d *man/solid_session.Rd
+31eca42b3a705e3761cff22da3cce943 *man/solidauthr-package.Rd
+643974c4df263727ffe4aa2d3fdbfaee *tests/testthat.R
+d66e6b36a6164295fb94799f904bbb4a *tests/testthat/test-dpop.R
+dcd111abece2e7e03b006e19bc7a0d96 *tests/testthat/test-token-request.R
